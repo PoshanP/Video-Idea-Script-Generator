@@ -1,0 +1,23 @@
+{
+  "name": "script-video",
+  "version": "1.0.0",
+  "description": "Content pipeline for short-form developer videos — Remotion intro/transition clips",
+  "scripts": {
+    "dev": "npx remotion studio",
+    "build": "npx remotion render",
+    "render": "npx remotion render"
+  },
+  "dependencies": {
+    "@remotion/cli": "4.0.261",
+    "@remotion/noise": "4.0.261",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "remotion": "4.0.261",
+    "zod": "^3.24.4"
+  },
+  "devDependencies": {
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "typescript": "^5.8.3"
+  }
+}

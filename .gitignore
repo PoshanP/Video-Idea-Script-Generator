@@ -1,0 +1,16 @@
+node_modules/
+dist/
+content/videos/
+.env
+.env.local
+.env.*
+!.env.example
+CLAUDE.local.md
+.claude/settings.local.json
+.claude/agent-memory-local/
+.gemini/.env
+*.mp4
+*.webm
+*.mov
+.DS_Store
+.devswarm-temp/
